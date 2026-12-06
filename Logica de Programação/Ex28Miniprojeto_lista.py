@@ -18,6 +18,5 @@ for i in range(0, 5):
     lista_nome.append(nome)
     lista_idade.append(idade)
 
-
 print(lista_nome)
 print(lista_idade)
